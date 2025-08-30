@@ -1,11 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Company Website</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">🌐 Company</div>
+    <ul>
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="profile.html">Our Profile</a></li>
+      <li><a href="#">Portfolio</a></li>
+      <li><a href="#message">Message Us</a></li>
+    </ul>
+  </nav>
+
+  <!-- Banner -->
+  <section class="banner">
+    <div class="banner-text">
+      <h1 id="welcome-text">Hi, Welcome To Website</h1>
+      <p>Ini adalah website latihan pertama</p>
+    </div>
+  </section>
+
+  <!-- Headquarter -->
+  <section class="headquarter">
+    <h2>Our Headquarter</h2>
+    <div class="cities">
+      <div class="city">
+        <div class="circle"></div>
+        <p>Jakarta</p>
+      </div>
+      <div class="city">
+        <div class="circle"></div>
+        <p>Bandung</p>
+      </div>
+      <div class="city">
+        <div class="circle"></div>
+        <p>Surabaya</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Message Us -->
+  <section class="message" id="message">
+    <h2>Message Us</h2>
+    <div class="form-container">
+      <form id="contactForm">
+        <label>Nama:</label>
+       <label for="name">Nama:</label>
+<input type="text" id="name" name="name" required>
+
+<label for="email">Email:</label>
+<input type="email" id="email" name="email" required>
+
+<label for="phone">Phone Number:</label>
+<input type="tel" id="phone" name="phone" required pattern="[0-9]{10,13}">
+
+<label for="messageInput">Pesan:</label>
+<textarea id="messageInput" name="message" required></textarea>
+
+<button type="submit">Submit</button>
+
+      </form>
+
+      <div class="form-result" id="formResult">
+        <h3>Hasil Form:</h3>
+        <p><b>Nama:</b> <span id="resName"></span></p>
+        <p><b>Email:</b> <span id="resEmail"></span></p>
+        <p><b>Phone:</b> <span id="resPhone"></span></p>
+        <p><b>Pesan:</b> <span id="resMessage"></span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Created by RevU | 2025</p>
+  </footer>
+
+  <script src="js/script.js"></script>
 </body>
 </html>
